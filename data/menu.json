@@ -228,7 +228,7 @@
       "extraPrice": null,
       "image": "resimler/cay.jpg",
       "icon": "☕",
-      "visible": false
+      "visible": true
     },
     {
       "id": "sicak-icecekler-2",
